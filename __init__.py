@@ -5,9 +5,8 @@
 
 import os
 
-# 让 nodes.py 中通过 PromptServer.instance.routes 注册的 HTTP 接口生效；
-# 若你的路由实际写在 server.py 中，则改成 from . import server。
-from . import nodes  # noqa: F401  （导入即完成路由注册）
+from . import nodes    # noqa: F401  节点定义
+from . import server   # noqa: F401  HTTP 路由
 
 NODE_CLASS_MAPPINGS = nodes.NODE_CLASS_MAPPINGS
 NODE_DISPLAY_NAME_MAPPINGS = nodes.NODE_DISPLAY_NAME_MAPPINGS
